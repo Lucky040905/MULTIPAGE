@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>LUCKY | Contact</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <ul class="links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="page-title">
+    <h1>Get in touch</h1>
+    <p class="sub">Send me a message or reach me directly. I usually reply within a day.</p>
+  </div>
+
+  <section class="contact" style="padding-top:1rem">
+
+    <!-- Contact form -->
+    <div>
+      <form name="contactForm" onsubmit="return validateForm()" novalidate>
+        <div>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your name">
+          <span class="err" id="nameErr"></span>
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email">
+          <span class="err" id="emailErr"></span>
+        </div>
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Enter message"></textarea>
+          <span class="err" id="msgErr"></span>
+        </div>
+        <button class="btn" type="submit">Send message</button>
+        <div class="ok" id="success" role="status">Thanks! Your message is ready to send. We will connect this form to a server in the next task.</div>
+      </form>
+    </div>
+
+  
+    <aside class="info">
+      <h2 style="font-size:1.5rem;margin-bottom:1rem">Reach me directly</h2>
+      <ul class="contact-list">
+        <li>
+          <a href="tel:+9198XXXXXX65">
+            <span class="ico"><i class="fa-solid fa-phone"></i></span>
+            <span><small>Phone</small>+91 98XXXXXX65</span> 
+          </a>
+        </li>
+        <li>
+          <a href="mailto:luckythukran@gmail.com"> 
+            <span class="ico"><i class="fa-solid fa-envelope"></i></span>
+            <span><small>Personal email</small>luckythukran@gmail.com</span> 
+          </a>
+        </li>
+        <li>
+          <a href="mailto:lucky_2024bcse056@nitsri.ac.in"> 
+            <span class="ico"><i class="fa-solid fa-graduation-cap"></i></span>
+            <span><small>College email</small>lucky_2024bcse056@nitsri.ac.in</span> 
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/Lucky040905" target="_blank" rel="noopener"> 
+            <span class="ico"><i class="fa-brands fa-github"></i></span>
+            <span><small>GitHub</small>https://github.com/Lucky040905</span> <!-- CHANGE -->
+          </a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/in/lucky-79206538a/" target="_blank" rel="noopener">
+            <span class="ico"><i class="fa-brands fa-linkedin"></i></span>
+            <span><small>LinkedIn</small>linkedin.com/in/lucky-79206538a</span>
+          </a>
+        </li>
+      </ul>
+    </aside>
+
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">&copy; 2026 Lucky. Built as part of the Full Stack Web Development Internship, Task 2.</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
